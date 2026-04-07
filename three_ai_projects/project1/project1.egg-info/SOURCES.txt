@@ -1,0 +1,9 @@
+README.md
+app.py
+main.py
+pyproject.toml
+project1.egg-info/PKG-INFO
+project1.egg-info/SOURCES.txt
+project1.egg-info/dependency_links.txt
+project1.egg-info/requires.txt
+project1.egg-info/top_level.txt

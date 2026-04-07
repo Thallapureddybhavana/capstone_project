@@ -1,0 +1,47 @@
+Metadata-Version: 2.4
+Name: project1
+Version: 0.1.0
+Summary: CV to job-fit analyzer with tailored application content generation
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: beautifulsoup4>=4.12.3
+Requires-Dist: pypdf>=4.3.1
+Requires-Dist: python-docx>=1.1.2
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: requests>=2.32.3
+Requires-Dist: streamlit>=1.39.0
+
+## AI CV Job Analyzer
+
+This project provides a Streamlit website that:
+
+- accepts CV upload (`.pdf`, `.docx`, `.txt`)
+- takes a job URL
+- scrapes job page text
+- compares CV and job requirements
+- shows matched skills and skills to improve
+- generates:
+  - cold email
+  - cover letter
+  - interview tips
+
+## Run Locally
+
+### 1) Install dependencies
+
+```powershell
+pip install -e .
+```
+
+### 2) Start the website
+
+```powershell
+streamlit run app.py
+```
+
+Then open the local URL shown in terminal (usually `http://localhost:8501`).
+
+## Notes
+
+- Some job pages block scraping or require JavaScript; in those cases, try another public job URL.
+- Skill matching uses a predefined technical/professional skill list and keyword matching.
